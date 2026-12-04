@@ -168,8 +168,8 @@ Multi-agent QA system for automated debugging support, browser automation, and n
 
 ## 💼 Experience
 
-**Full Stack Developer Intern - Lawable.in**  
-*Current*
+**AI Engineer Intern - Lawable.in**  
+*20 June to 19 sept*
 
 - Developing an AI-powered legal-tech platform across a React/Next.js TypeScript frontend and Node.js/Express backend.
 - Working with PostgreSQL through Prisma ORM for relational data modeling and Redis for caching and performance optimization.
